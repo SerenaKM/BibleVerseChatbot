@@ -19,6 +19,13 @@ Reflection (process, challenges, successes, learnings, as well as ethical concer
 •	Finding out what the encoding of the datasets were 
 •	Making sure to convert to the correct data type when looking up things in the dictionary
 •	Use of a retrieval-based chatbot minimises ethical concerns, as long as the original data was correct
+•	Learning about Flask as I wanted to create a frontend to incorporate my JavaScript/HTML/CSS learnings and also for easier user interface than the terminal
+•	Learning more about Python such as __init__.py files and if __name__ == "__main__"
+•	Learning to match the API route between the frontend and backend
 
 List of dependencies for your project, including any libraries or packages your code relies on, and any datasets used (if possible, provide a link to your dataset)
 •	Dataset used - https://www.kaggle.com/datasets/oswinrh/bible/data
+
+Credits:
+•	Build a Chat App with HTML, CSS and Vanilla JavaScript for helping me format the chat interface - https://www.youtube.com/watch?v=_sxoqRIbW0c
+•	How to Create a Web Application in Python using Flask for helping with integrating Flask into my program - https://www.youtube.com/watch?v=jQjjqEjZK58
